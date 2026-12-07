@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 import { site, seo, services, faqs } from "@/data/site";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -42,10 +43,12 @@ const jsonLd = {
       url: site.url,
       email: `mailto:${site.email}`,
       jobTitle: site.role,
+      alumniOf: { "@type": "CollegeOrUniversity", name: "University of Agriculture Faisalabad" },
+      image: `${site.url}/zain-photo.svg`,
       description: seo.description,
       address: { "@type": "PostalAddress", addressLocality: "Lahore", addressCountry: "PK" },
       knowsAbout: ["React", "Node.js", "Express", "MongoDB", "TypeScript", "Next.js", "NestJS", "PostgreSQL", "Redis", "Stripe", "Shopify", "WordPress", "AI automation"],
-      sameAs: [site.facebook, "https://github.com/zain8404"],
+      sameAs: [site.facebook, site.github, site.linkedin, site.fiverr, site.peopleperhour].filter(Boolean),
     },
     {
       "@type": "ProfessionalService",
@@ -76,6 +79,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         {children}
+        <Analytics />
       </body>
     </html>
   );

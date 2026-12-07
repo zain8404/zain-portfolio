@@ -1,0 +1,18 @@
+.page { background: var(--cream); min-height: 100vh; padding: 30px 5vw 60px; }
+.bar { max-width: 860px; margin: 0 auto 20px; display: flex; justify-content: space-between; align-items: center; font-weight: 600; }
+.cv { max-width: 860px; margin: 0 auto; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 50px; font-size: 15px; line-height: 1.55; }
+.cv h1 { font-family: var(--font-head); font-size: 40px; letter-spacing: -.02em; }
+.role { color: var(--coral); font-weight: 700; font-size: 18px; }
+.contact { color: var(--muted); margin-top: 6px; font-size: 14px; }
+.cv h2 { font-family: var(--font-head); font-size: 15px; letter-spacing: .15em; text-transform: uppercase; color: var(--navy); border-bottom: 2px solid var(--navy); padding-bottom: 4px; margin: 28px 0 12px; }
+.block { margin-bottom: 14px; }
+.head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.head span { color: var(--muted); font-size: 14px; }
+.sub { color: var(--navy); font-size: 14px; margin: 2px 0 4px; }
+.cv ul { margin-left: 18px; color: #3b2f2a; }
+@media print {
+  .bar { display: none; }
+  .page { padding: 0; background: #fff; }
+  .cv { border: 0; padding: 0; }
+}
+@media (max-width: 600px) { .cv { padding: 26px; } }

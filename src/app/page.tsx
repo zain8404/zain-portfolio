@@ -2,7 +2,12 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Marquee from "@/components/Marquee";
 import About from "@/components/About";
+import Projects from "@/components/Projects";
+import Highlights from "@/components/Highlights";
+import Experience from "@/components/Experience";
+import Testimonials from "@/components/Testimonials";
 import Services from "@/components/Services";
+import Pricing from "@/components/Pricing";
 import TechStack from "@/components/TechStack";
 import Process from "@/components/Process";
 import Faq from "@/components/Faq";
@@ -23,7 +28,12 @@ export default function Home() {
         <Hero />
         <Marquee />
         <About />
+        <Projects />
+        <Highlights />
+        <Experience />
+        <Testimonials />
         <Services />
+        <Pricing />
         <TechStack />
         <Process />
         <Faq />

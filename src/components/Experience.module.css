@@ -1,0 +1,9 @@
+.wrap { background: var(--peach-soft); }
+.timeline { list-style: none; display: grid; gap: 0; max-width: 980px; }
+.item { display: grid; grid-template-columns: 200px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); }
+.when { font-family: var(--font-head); color: var(--coral); font-weight: 700; font-size: 15px; }
+.item h3 { font-family: var(--font-head); font-size: 26px; }
+.item h3 span { color: var(--muted); font-weight: 400; font-size: 18px; }
+.role { color: var(--navy); font-weight: 600; margin: 4px 0 10px; }
+.item ul { margin-left: 18px; color: var(--muted); line-height: 1.65; display: grid; gap: 4px; }
+@media (max-width: 700px) { .item { grid-template-columns: 1fr; gap: 6px; } }

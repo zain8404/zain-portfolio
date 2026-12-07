@@ -14,14 +14,14 @@ export default function Navbar() {
   }, []);
   return (
     <nav className={`${styles.nav} ${scrolled ? styles.scrolled : ""}`}>
-      <a href="#top" className={styles.logo}>{site.shortName}<span>.</span>dev</a>
+      <a href="/#top" className={styles.logo}>{site.shortName}<span>.</span>dev</a>
       <ul className={`${styles.links} ${open ? styles.open : ""}`}>
         {navLinks.map((l) => (
           <li key={l.href}><a href={l.href} onClick={() => setOpen(false)}>{l.label}</a></li>
         ))}
       </ul>
       <div className={styles.right}>
-        <a href="#contact" className="btn btn-primary" style={{ padding: "10px 20px", fontSize: 14 }}>Let&apos;s talk</a>
+        <a href="/#contact" className="btn btn-primary" style={{ padding: "10px 20px", fontSize: 14 }}>Let&apos;s talk</a>
         <button className={styles.burger} aria-label="Menu" onClick={() => setOpen(!open)}>
           <span /><span />
         </button>
