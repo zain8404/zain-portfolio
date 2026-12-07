@@ -11,7 +11,7 @@ export default function About() {
         <div className="reveal">
           <div className={styles.photoRow}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/zain-photo.svg" alt="Zain Ul Aabideen, Full-Stack MERN developer" className={styles.photo} width={140} height={140} />
+            <img src="/zain-ul-aabideen.jpg" alt="Zain Ul Aabideen, Full-Stack MERN developer" className={styles.photo} width={140} height={140} />
             <div>
               <b className={styles.photoName}>Zain Ul Aabideen</b>
               <span className={styles.photoSub}>{education.degree} · {education.school} ({education.year})</span>

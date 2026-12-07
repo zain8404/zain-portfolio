@@ -83,11 +83,11 @@ export const process = [
 ];
 
 export const seo = {
-  title: "Zain Ul Aabideen | Full-Stack MERN Developer (React, Node.js)",
+  title: "Zain Ul Aabideen | MERN Stack & SaaS Developer (React, Node.js)",
   description:
-    "Hire Zain Ul Aabideen, a Full-Stack MERN developer (React, Node.js, MongoDB) from Lahore, Pakistan. Custom web apps, SaaS MVPs, dashboards, CRMs, AI chatbots, Shopify and WordPress sites for startups and small businesses worldwide.",
+    "Zain Ul Aabideen, Full-Stack MERN Developer in Lahore, Pakistan. I build SaaS apps, dashboards and custom web apps with React, Node.js and MongoDB for businesses worldwide.",
   keywords: [
-    "Zain Ul Aabideen", "MERN stack developer", "full stack developer", "React developer",
+    "Zain Ul Aabideen", "MERN stack developer", "full stack developer", "full stack web developer", "React.js developer", "SaaS MVP development", "custom web application development",
     "Node.js developer", "React Native developer", "hire MERN developer", "freelance web developer",
     "SaaS developer", "dashboard development", "CRM development", "AI chatbot developer",
     "Shopify developer", "WordPress developer", "web developer Lahore", "remote developer Pakistan",

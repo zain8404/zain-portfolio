@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { site } from "@/data/site";
+import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: "Privacy note",
@@ -7,9 +8,19 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacy" },
 };
 
+const crumbLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: site.url },
+    { "@type": "ListItem", position: 2, name: "Privacy note", item: `${site.url}/privacy` },
+  ],
+};
+
 export default function Privacy() {
   return (
     <main className="section" style={{ maxWidth: 820, margin: "0 auto" }}>
+      <JsonLd data={crumbLd} />
       <a href="/" style={{ fontWeight: 600 }}>← Back to portfolio</a>
       <h1 className="h2" style={{ marginTop: 30, marginBottom: 24 }}>Privacy note</h1>
       <div style={{ display: "grid", gap: 16, color: "var(--muted)", lineHeight: 1.7, fontSize: 17 }}>

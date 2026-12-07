@@ -173,7 +173,7 @@ export default function IdCard() {
             <div className={styles.logo}><b>zain<span>.</span>dev</b><small>Web · Mobile · AI</small></div>
             <div className={styles.photoRing}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/zain-photo.svg" alt="Zain Ul Aabideen" draggable={false} />
+              <img src="/zain-ul-aabideen.jpg" alt="Zain Ul Aabideen, Full-Stack MERN developer in Lahore" draggable={false} />
             </div>
             <h3 className={styles.name}>Zain Ul Aabideen</h3>
             <p className={styles.job}>Full-Stack MERN Developer</p>

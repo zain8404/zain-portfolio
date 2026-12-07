@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
-import { site, seo, services, faqs } from "@/data/site";
+import { site, seo, services } from "@/data/site";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const space = Space_Grotesk({ subsets: ["latin"], weight: ["400", "500", "700"], variable: "--font-space", display: "swap" });
@@ -44,7 +44,7 @@ const jsonLd = {
       email: `mailto:${site.email}`,
       jobTitle: site.role,
       alumniOf: { "@type": "CollegeOrUniversity", name: "University of Agriculture Faisalabad" },
-      image: `${site.url}/zain-photo.svg`,
+      image: `${site.url}/zain-ul-aabideen.jpg`,
       description: seo.description,
       address: { "@type": "PostalAddress", addressLocality: "Lahore", addressCountry: "PK" },
       knowsAbout: ["React", "Node.js", "Express", "MongoDB", "TypeScript", "React Native", "PostgreSQL", "Redis", "Socket.io", "Stripe", "OpenAI API", "Shopify", "WordPress"],
@@ -66,10 +66,6 @@ const jsonLd = {
       },
     },
     { "@type": "WebSite", "@id": `${site.url}/#website`, url: site.url, name: `${site.name} Portfolio`, inLanguage: "en", publisher: { "@id": `${site.url}/#person` } },
-    {
-      "@type": "FAQPage",
-      mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
-    },
   ],
 };
 
