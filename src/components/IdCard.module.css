@@ -1,0 +1,45 @@
+.stage { position: relative; height: 640px; width: 100%; user-select: none; }
+.svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.strap { fill: none; stroke: var(--coral); stroke-width: 16; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 3px 3px rgba(0,0,0,.15)); }
+.card { position: absolute; left: 0; top: 0; transform-origin: 50% 0; cursor: grab; touch-action: none; perspective: 1200px; will-change: transform; outline: none; }
+.card:focus-visible .face { box-shadow: 0 0 0 3px var(--navy); }
+.grabbing { cursor: grabbing; }
+.clip { position: absolute; top: -26px; left: 50%; width: 30px; height: 40px; transform: translateX(-50%); z-index: 3;
+  background: linear-gradient(90deg, #9aa1ad, #eef0f3 45%, #a7adb8); border-radius: 8px 8px 6px 6px; box-shadow: 0 2px 4px rgba(0,0,0,.25); }
+.clip span { position: absolute; left: 50%; top: 8px; width: 12px; height: 12px; transform: translateX(-50%); border-radius: 50%; background: #6b7280; box-shadow: inset 0 1px 2px rgba(0,0,0,.4); }
+.inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .7s cubic-bezier(.2,.8,.2,1); transform: rotateY(var(--tilt, 0deg)); }
+.flipped { transform: rotateY(calc(180deg + var(--tilt, 0deg))); }
+.face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 22px; overflow: hidden;
+  background: #fff; border: 8px solid #f1f2f4; box-shadow: 0 30px 60px -25px rgba(18,31,69,.5); text-align: center; }
+.slot { position: absolute; top: 10px; left: 50%; width: 64px; height: 8px; transform: translateX(-50%); border-radius: 6px; background: #e6e8ec; z-index: 2; }
+.wave { position: absolute; inset: 0 0 auto 0; height: 190px; background: linear-gradient(135deg, #ff7a45, var(--coral)); clip-path: path("M0 0 H290 V70 C210 70 180 150 100 175 C60 188 20 185 0 180 Z"); }
+.logo { position: relative; margin: 34px 0 0 22px; text-align: left; color: #fff; z-index: 1; }
+.logo b { font-family: var(--font-head); font-size: 22px; display: block; }
+.logo b span { color: var(--navy); }
+.logo small { font-size: 11px; font-weight: 600; opacity: .9; letter-spacing: .05em; }
+.photoRing { position: relative; z-index: 1; width: 132px; height: 132px; margin: 14px auto 0; border-radius: 50%; padding: 5px; background: linear-gradient(135deg, var(--coral), #ffb38a); }
+.photoRing img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 4px solid #fff; display: block; pointer-events: none; }
+.name { font-family: var(--font-head); color: var(--coral); font-size: 25px; margin-top: 14px; letter-spacing: -.01em; }
+.job { font-weight: 700; color: var(--ink); font-size: 15px; margin-top: 2px; }
+.info { margin: 12px auto 0; display: grid; gap: 3px; font-size: 12.5px; width: max-content; text-align: left; }
+.info div { display: flex; gap: 6px; }
+.info dt { color: var(--coral); font-weight: 700; }
+.info dd { color: var(--muted); }
+.info .ok { color: #16a34a; font-weight: 600; }
+.barcode { width: 150px; height: 26px; margin: 12px auto 0;
+  background: repeating-linear-gradient(90deg, #111 0 2px, transparent 2px 4px, #111 4px 5px, transparent 5px 8px, #111 8px 11px, transparent 11px 13px); }
+.url { font-size: 11px; color: var(--coral); margin-top: 6px; }
+.back { transform: rotateY(180deg); padding: 40px 26px 26px; text-align: left; font-size: 13px; color: var(--muted); }
+.cornerTop { position: absolute; top: 0; left: 0; width: 140px; height: 60px; background: linear-gradient(135deg, #ff7a45, var(--coral)); border-bottom-right-radius: 100% 100%; }
+.cornerBottom { position: absolute; bottom: 0; right: 0; width: 120px; height: 46px; background: linear-gradient(135deg, #ff7a45, var(--coral)); border-top-left-radius: 100% 100%; }
+.logoBack { text-align: center; margin: 10px 0 18px; position: relative; }
+.logoBack b { font-family: var(--font-head); font-size: 26px; color: var(--coral); }
+.logoBack b span { color: var(--navy); }
+.back h4 { color: var(--coral); font-family: var(--font-head); font-size: 15px; margin-bottom: 8px; }
+.back ul { margin: 0 0 14px 16px; display: grid; gap: 4px; }
+.back ul li::marker { color: var(--coral); }
+.back hr { border: 0; border-top: 2px solid var(--coral); opacity: .5; margin: 6px 0 14px; }
+.back p { margin-bottom: 4px; word-break: break-all; }
+.back p b { color: var(--coral); }
+.hint { position: absolute; bottom: 0; left: 0; right: 0; text-align: center; font-size: 13px; color: var(--muted); font-weight: 600; pointer-events: none; }
+@media (max-width: 900px) { .stage { height: 600px; } }

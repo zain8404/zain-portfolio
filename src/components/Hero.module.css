@@ -1,6 +1,6 @@
 .hero {
   min-height: 100vh; display: grid; grid-template-columns: 1.1fr 1fr; align-items: center;
-  gap: 30px; padding: 110px 5vw 50px; position: relative;
+  gap: 30px; padding: 110px 5vw 50px; position: relative; overflow: hidden;
   background:
     radial-gradient(60% 60% at 85% 40%, rgba(247,211,193,.9) 0%, transparent 70%),
     radial-gradient(40% 40% at 10% 90%, rgba(29,52,120,.07) 0%, transparent 70%),
