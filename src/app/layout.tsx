@@ -1,25 +1,82 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
-import { site } from "@/data/site";
+import { site, seo, services, faqs } from "@/data/site";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const space = Space_Grotesk({ subsets: ["latin"], weight: ["400", "500", "700"], variable: "--font-space" });
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+const space = Space_Grotesk({ subsets: ["latin"], weight: ["400", "500", "700"], variable: "--font-space", display: "swap" });
 
 export const metadata: Metadata = {
-  title: `${site.name} | ${site.role}`,
-  description:
-    "Full-Stack MERN developer from Lahore. Web apps, dashboards, SaaS, AI automation, Shopify and WordPress sites for small businesses and startups.",
+  metadataBase: new URL(site.url),
+  title: { default: seo.title, template: `%s | ${site.name}` },
+  description: seo.description,
+  keywords: seo.keywords,
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
+  applicationName: `${site.name} Portfolio`,
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
   openGraph: {
-    title: `${site.name} | ${site.role}`,
-    description: "Web apps, dashboards, SaaS and AI automation for small businesses and startups.",
+    type: "profile",
+    url: "/",
+    siteName: `${site.name} Portfolio`,
+    title: seo.title,
+    description: seo.description,
+    locale: "en_US",
+    firstName: "Zain Ul",
+    lastName: "Aabideen",
   },
+  twitter: { card: "summary_large_image", title: seo.title, description: seo.description },
+  category: "technology",
+};
+
+export const viewport: Viewport = { themeColor: "#e8553a", width: "device-width", initialScale: 1 };
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": `${site.url}/#person`,
+      name: site.name,
+      url: site.url,
+      email: `mailto:${site.email}`,
+      jobTitle: site.role,
+      description: seo.description,
+      address: { "@type": "PostalAddress", addressLocality: "Lahore", addressCountry: "PK" },
+      knowsAbout: ["React", "Node.js", "Express", "MongoDB", "TypeScript", "Next.js", "NestJS", "PostgreSQL", "Redis", "Stripe", "Shopify", "WordPress", "AI automation"],
+      sameAs: [site.facebook, "https://github.com/zain8404"],
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": `${site.url}/#service`,
+      name: `${site.name} – Web Development`,
+      url: site.url,
+      email: site.email,
+      founder: { "@id": `${site.url}/#person` },
+      areaServed: "Worldwide",
+      address: { "@type": "PostalAddress", addressLocality: "Lahore", addressCountry: "PK" },
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Services",
+        itemListElement: services.map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: s.title, description: s.text } })),
+      },
+    },
+    { "@type": "WebSite", "@id": `${site.url}/#website`, url: site.url, name: `${site.name} Portfolio`, inLanguage: "en", publisher: { "@id": `${site.url}/#person` } },
+    {
+      "@type": "FAQPage",
+      mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    },
+  ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${inter.variable} ${space.variable}`}>
-      <body>{children}</body>
+      <body>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        {children}
+      </body>
     </html>
   );
 }

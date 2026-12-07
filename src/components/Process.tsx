@@ -10,7 +10,7 @@ export default function Process() {
         {process.map((s, i) => (
           <div key={s.title} className={`${styles.step} reveal`}>
             <span className={styles.stepNum}>0{i + 1}</span>
-            <h4>{s.title}</h4>
+            <h3>{s.title}</h3>
             <p>{s.text}</p>
           </div>
         ))}

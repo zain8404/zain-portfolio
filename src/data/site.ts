@@ -1,6 +1,7 @@
 // All the text on the site lives here. Edit this file to update your portfolio.
 
 export const site = {
+  url: "https://zain-portfolio-mocha.vercel.app", // change when you add a custom domain
   name: "Zain Ul Aabideen",
   shortName: "zain",
   role: "Full-Stack MERN Developer",
@@ -22,6 +23,7 @@ export const navLinks = [
   { label: "Services", href: "#services" },
   { label: "Stack", href: "#stack" },
   { label: "Process", href: "#process" },
+  { label: "FAQ", href: "#faq" },
 ];
 
 export const marquee = [
@@ -69,4 +71,23 @@ export const process = [
   { title: "Design", text: "I map out screens and features so you see it before it's built." },
   { title: "Build", text: "Regular updates and demo links so you can follow every step." },
   { title: "Launch", text: "Deployed, tested and handed over, with support after launch." },
+];
+
+export const seo = {
+  title: "Zain Ul Aabideen | Full-Stack MERN Developer (React, Node.js)",
+  description:
+    "Hire Zain Ul Aabideen, a Full-Stack MERN developer (React, Node.js, MongoDB) from Lahore, Pakistan. Custom web apps, SaaS MVPs, dashboards, CRMs, AI chatbots, Shopify and WordPress sites for startups and small businesses worldwide.",
+  keywords: [
+    "Zain Ul Aabideen", "MERN stack developer", "full stack developer", "React developer",
+    "Node.js developer", "Next.js developer", "hire MERN developer", "freelance web developer",
+    "SaaS developer", "dashboard development", "CRM development", "AI chatbot developer",
+    "Shopify developer", "WordPress developer", "web developer Lahore", "remote developer Pakistan",
+  ],
+};
+
+export const faqs = [
+  { q: "What does Zain Ul Aabideen do?", a: "I'm a Full-Stack MERN developer. I build custom web apps, SaaS products, dashboards, CRMs, AI chatbots and automation, mobile apps, and Shopify or WordPress websites." },
+  { q: "Which technologies do you use?", a: "Mainly React, Node.js, Express and MongoDB with TypeScript, plus NestJS, PostgreSQL, Redis, Stripe payments, JWT auth and WebSockets. For stores and simple sites I also use Shopify and WordPress." },
+  { q: "Do you work with clients outside Pakistan?", a: "Yes. I'm based in Lahore, Pakistan and work remotely with clients and teams in other countries." },
+  { q: "How do we start a project?", a: "Email me at zaincodex0@gmail.com or message me on Facebook with what you need. We discuss your goal and budget, then I send a clear plan before any work starts." },
 ];

@@ -80,7 +80,7 @@ export default function CursorCharacter() {
             <img
               key={f}
               src={`/character/${f}.svg`}
-              alt={f === "c" ? "Zain's woollen 3D character" : ""}
+              alt={f === "c" ? "Zain Ul Aabideen, Full-Stack MERN developer, as a knitted 3D character" : ""}
               className={`${styles.frame} ${dir === f ? styles.on : ""}`}
               draggable={false}
             />
