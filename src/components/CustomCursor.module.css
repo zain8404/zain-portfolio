@@ -1,0 +1,8 @@
+.cursor {
+  position: fixed; top: -50px; left: -50px; width: 14px; height: 14px; border-radius: 50%;
+  background: var(--coral); pointer-events: none; z-index: 999;
+  transform: translate(-50%, -50%); transition: width .2s, height .2s, opacity .2s;
+  mix-blend-mode: multiply;
+}
+.big { width: 46px; height: 46px; opacity: .45; }
+@media (hover: none) { .cursor { display: none; } }

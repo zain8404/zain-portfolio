@@ -1,0 +1,38 @@
+.wrap { position: relative; display: flex; justify-content: center; align-items: center; }
+.glow {
+  position: absolute; width: 92%; aspect-ratio: 1; border-radius: 50%;
+  background: radial-gradient(circle, rgba(232,85,58,.18) 0%, rgba(29,52,120,.08) 45%, transparent 70%);
+  filter: blur(10px);
+}
+.char {
+  width: min(560px, 100%); aspect-ratio: 1; position: relative; border-radius: 50%;
+  overflow: hidden; background: var(--peach);
+  box-shadow: 0 0 0 10px var(--cream), 0 0 0 12px var(--line), 0 40px 80px -30px rgba(30,21,18,.35);
+}
+.inner { position: absolute; inset: 0; will-change: transform; }
+.frame {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  opacity: 0; transition: opacity .18s ease; user-select: none;
+}
+.on { opacity: 1; }
+.bubble {
+  position: absolute; top: 4%; right: 0; background: var(--navy); color: #fff;
+  font-size: 13px; font-weight: 600; padding: 10px 14px; border-radius: 16px 16px 4px 16px;
+  animation: float 3s ease-in-out infinite;
+}
+.chip {
+  position: absolute; background: #fff; border: 1px solid var(--line); color: var(--ink);
+  padding: 8px 14px; border-radius: 12px; font-size: 13px; font-weight: 600;
+  box-shadow: 0 10px 24px -12px rgba(30,21,18,.25); animation: float 4s ease-in-out infinite;
+}
+.chip::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 8px; background: var(--coral); }
+.a { left: 0; top: 30%; }
+.b { left: 6%; bottom: 10%; animation-delay: 1s; }
+.b::before { background: var(--navy); }
+.c { right: 0; bottom: 22%; animation-delay: 2s; }
+@keyframes float { 50% { transform: translateY(-8px); } }
+@media (max-width: 900px) {
+  .char { width: min(360px, 78vw); }
+  .chip { display: none; }
+  .bubble { right: 4%; }
+}
