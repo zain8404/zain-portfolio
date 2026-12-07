@@ -1,4 +1,4 @@
-import CursorCharacter from "./CursorCharacter";
+import PhotoCard from "./PhotoCard";
 import TypingText from "./TypingText";
 import { site } from "@/data/site";
 import styles from "./Hero.module.css";
@@ -17,7 +17,7 @@ export default function Hero() {
           <a href="#services" className="btn btn-outline">What I build</a>
         </div>
       </div>
-      <CursorCharacter />
+      <PhotoCard />
       <div className={styles.scroll}>SCROLL ↓</div>
     </section>
   );
