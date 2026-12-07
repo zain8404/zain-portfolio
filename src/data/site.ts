@@ -30,6 +30,7 @@ export const navLinks = [
   { label: "About", href: "/#about" },
   { label: "Projects", href: "/#projects" },
   { label: "Experience", href: "/#experience" },
+  { label: "Reviews", href: "/#reviews" },
   { label: "Services", href: "/#services" },
   { label: "FAQ", href: "/#faq" },
 ];
@@ -219,7 +220,26 @@ export const highlights = [
 ];
 
 // Add real client reviews here (from Fiverr, PeoplePerHour, LinkedIn...). Empty = section hidden.
-export const testimonials: { quote: string; name: string; project: string; source?: string }[] = [];
+export const testimonials: { quote: string; name: string; project: string; source?: string }[] = [
+  {
+    quote: "Exceptional developer. Built a beautiful, clean, and fast custom software MVP exactly to my specifications. Great communication throughout the process and an incredibly smooth handover of the code and deployment. Highly recommended.",
+    name: "danbruton",
+    project: "Custom software MVP",
+    source: "Fiverr · United States · ★★★★★",
+  },
+  {
+    quote: "Excellent quality and responsiveness.",
+    name: "danbruton",
+    project: "Development & MVP",
+    source: "Fiverr · United States · ★★★★★",
+  },
+  {
+    quote: "Excellent, highly recommended",
+    name: "danbruton",
+    project: "Development & MVP",
+    source: "Fiverr · United States · ★★★★★",
+  },
+];
 
 // Fill in to show a pricing section. Empty = hidden.
 export const pricing: { title: string; price: string; timeline: string; points: string[] }[] = [];
