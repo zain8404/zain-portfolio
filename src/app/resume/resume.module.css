@@ -16,3 +16,8 @@
   .cv { border: 0; padding: 0; }
 }
 @media (max-width: 600px) { .cv { padding: 26px; } }
+.skills { display: grid; gap: 4px; }
+.skills div { display: flex; gap: 6px; flex-wrap: wrap; }
+.skills dt { font-weight: 700; min-width: 130px; }
+.cv a { color: var(--navy); }
+.cv p { margin-bottom: 4px; }
