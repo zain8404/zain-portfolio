@@ -21,3 +21,6 @@
 .skills dt { font-weight: 700; min-width: 130px; }
 .cv a { color: var(--navy); }
 .cv p { margin-bottom: 4px; }
+.pages { max-width: 900px; margin: 0 auto; display: grid; gap: 24px; }
+.sheet { width: 100%; height: auto; background: #fff; border-radius: 6px; box-shadow: 0 20px 50px -25px rgba(18,31,69,.35); }
+@media print { .sheet { box-shadow: none; break-after: page; } }
