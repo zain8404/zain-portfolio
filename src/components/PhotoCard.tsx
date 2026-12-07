@@ -15,8 +15,10 @@ export default function PhotoCard() {
     let tx = 0, ty = 0, cx = 0, cy = 0, raf = 0, last = performance.now();
     const set = (clientX: number, clientY: number) => {
       const r = box.getBoundingClientRect();
-      const x = (clientX - (r.left + r.width / 2)) / (window.innerWidth / 2);
-      const y = (clientY - (r.top + r.height / 2)) / (window.innerHeight / 2);
+      const mx = r.left + r.width / 2, my = r.top + r.height / 2;
+      // normalise each side separately so the card leans fully even when it sits off-centre
+      const x = (clientX - mx) / Math.max(60, clientX < mx ? mx : window.innerWidth - mx);
+      const y = (clientY - my) / Math.max(60, clientY < my ? my : window.innerHeight - my);
       tx = Math.max(-1, Math.min(1, x));
       ty = Math.max(-1, Math.min(1, y));
       last = performance.now();
@@ -31,12 +33,12 @@ export default function PhotoCard() {
       }
       cx += (tx - cx) * 0.08;
       cy += (ty - cy) * 0.08;
-      el.style.setProperty("--rx", `${(-cy * 14).toFixed(2)}deg`);
-      el.style.setProperty("--ry", `${(cx * 18).toFixed(2)}deg`);
+      el.style.setProperty("--rx", `${(-cy * 20).toFixed(2)}deg`);
+      el.style.setProperty("--ry", `${(cx * 24).toFixed(2)}deg`);
       el.style.setProperty("--gx", `${(50 + cx * 45).toFixed(1)}%`);
       el.style.setProperty("--gy", `${(50 + cy * 45).toFixed(1)}%`);
-      el.style.setProperty("--px", `${(cx * -12).toFixed(1)}px`);
-      el.style.setProperty("--py", `${(cy * -12).toFixed(1)}px`);
+      el.style.setProperty("--px", `${(cx * -16).toFixed(1)}px`);
+      el.style.setProperty("--py", `${(cy * -16).toFixed(1)}px`);
       raf = requestAnimationFrame(loop);
     };
     window.addEventListener("pointermove", onMove, { passive: true });
