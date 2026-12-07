@@ -48,11 +48,11 @@ export const about = {
   heading: "I turn messy business ideas into clean, working software.",
   paragraphs: [
     "I'm Zain, a Full-Stack developer working with React, Node.js, Express and MongoDB. I build the whole thing, from the database and API to the screen your customers actually use.",
-    "I've been writing code for over six years and building professionally since 2025, working remotely with teams and clients abroad. I hold a BS in Computer Science.",
+    "I have 1.5+ years of professional experience building SaaS platforms, CRMs and real-time systems, including apps for international clients. I hold a BS in Computer Science.",
     "My focus is simple: software that's fast, easy to use, and actually saves you time and money.",
   ],
   stats: [
-    { value: 6, suffix: "+", label: "years writing code" },
+    { text: "1.5+", label: "years professional experience" },
     { value: 10, suffix: "+", label: "core technologies" },
     { text: "24h", label: "reply time" },
     { text: "100%", label: "remote friendly" },
@@ -69,10 +69,10 @@ export const services = [
 ];
 
 export const stack = [
-  "TypeScript", "JavaScript", "React", "React Native", "Redux",
-  "Node.js", "Express", "NestJS", "MongoDB", "PostgreSQL", "Redis",
-  "Stripe", "JWT Auth", "WebSockets", "Shopify", "WordPress",
-];
+  "TypeScript", "JavaScript", "React", "React Native", "Expo", "Redux Toolkit", "Tailwind CSS",
+  "Node.js", "Express", "MongoDB", "PostgreSQL", "Redis", "Firebase", "Socket.io",
+  "Stripe", "JWT & OAuth", "OpenAI API", "Swagger", "Unit Testing", "Shopify", "WordPress",
+]
 
 export const process = [
   { title: "Discuss", text: "We talk about your goal, users and budget. You get a clear plan." },
@@ -87,7 +87,7 @@ export const seo = {
     "Hire Zain Ul Aabideen, a Full-Stack MERN developer (React, Node.js, MongoDB) from Lahore, Pakistan. Custom web apps, SaaS MVPs, dashboards, CRMs, AI chatbots, Shopify and WordPress sites for startups and small businesses worldwide.",
   keywords: [
     "Zain Ul Aabideen", "MERN stack developer", "full stack developer", "React developer",
-    "Node.js developer", "Next.js developer", "hire MERN developer", "freelance web developer",
+    "Node.js developer", "React Native developer", "hire MERN developer", "freelance web developer",
     "SaaS developer", "dashboard development", "CRM development", "AI chatbot developer",
     "Shopify developer", "WordPress developer", "web developer Lahore", "remote developer Pakistan",
   ],
@@ -95,7 +95,7 @@ export const seo = {
 
 export const faqs = [
   { q: "What does Zain Ul Aabideen do?", a: "I'm a Full-Stack MERN developer. I build custom web apps, SaaS products, dashboards, CRMs, AI chatbots and automation, mobile apps, and Shopify or WordPress websites." },
-  { q: "Which technologies do you use?", a: "Mainly React, Node.js, Express and MongoDB with TypeScript, plus NestJS, PostgreSQL, Redis, Stripe payments, JWT auth and WebSockets. For stores and simple sites I also use Shopify and WordPress." },
+  { q: "Which technologies do you use?", a: "Mainly React, Node.js, Express and MongoDB with TypeScript, plus React Native, PostgreSQL, Redis, Stripe payments, JWT auth, Socket.io and the OpenAI API. For stores and simple sites I also use Shopify and WordPress." },
   { q: "Do you work with clients outside Pakistan?", a: "Yes. I'm based in Lahore, Pakistan and work remotely with clients and teams in other countries." },
   { q: "How do we start a project?", a: "Email me at zaincodex0@gmail.com or message me on Facebook with what you need. We discuss your goal and budget, then I send a clear plan before any work starts." },
 ];
@@ -120,8 +120,8 @@ export const projects: Project[] = [
     title: "Curriculum R-Trivial",
     type: "Full-Stack SaaS · Education",
     problem: "UK teachers needed one place to build curriculum-aligned quizzes and vocabulary sets, sell lesson packs and give whole teams access.",
-    role: "Full-stack developer: frontend, NestJS API, payments and auth.",
-    stack: ["React 19", "Redux Toolkit", "TailwindCSS", "NestJS", "MongoDB", "Redis", "Stripe", "jsPDF", "Cloudinary", "JWT"],
+    role: "Full-stack developer: frontend, API, payments and auth.",
+    stack: ["React 19", "Redux Toolkit", "TailwindCSS", "Node.js", "MongoDB", "Redis", "Stripe", "jsPDF", "Cloudinary", "JWT"],
     highlights: [
       "Drag-and-drop quiz and vocabulary builders with question banks filterable by Key Stage, Year Group, Subject and Topic.",
       "Three payment channels in one access layer: Stripe subscriptions, one-time lesson-pack checkout and manual invoices for schools.",
@@ -146,19 +146,19 @@ export const projects: Project[] = [
     result: "A cross-platform iOS and Android app with fast proximity search and live chat from one codebase.",
   },
   {
-    slug: "realtime-chat",
-    title: "Privacy-First Chat Platform",
-    type: "Web App · Real-Time Communication",
-    problem: "Most chat apps let anyone message you. This one needed zero unsolicited contact.",
-    role: "Full-stack developer: architecture, backend, real-time engine and frontend.",
-    stack: ["React", "Vite", "Redux Toolkit", "Tailwind CSS", "Node.js", "Express", "MongoDB", "Socket.io", "Cloudinary"],
+    slug: "inspecai",
+    title: "InspecAI",
+    type: "AI Mobile App · Property Inspection",
+    problem: "An international property inspection client needed inspectors to document whole properties on site and turn them into clear, paid reports.",
+    role: "Sole developer: built the entire mobile app and backend from scratch, across five milestones.",
+    stack: ["React Native (Expo)", "Expo Router", "Node.js", "Express", "MongoDB", "OpenAI API", "Google Maps API", "Stripe", "JWT", "EAS"],
     highlights: [
-      "Chat Request handshake: no conversation opens until both sides confirm.",
-      "Instant message delivery with online/offline presence and live request status.",
-      "Secure HTTP-only cookie sessions with silent token refresh.",
-      "Avatars and cover images offloaded to Cloudinary CDN.",
+      "Separate flows for Inspectors, Buyers and Sellers with role-based access and full auth (signup, email verification, password reset).",
+      "Guided room-by-room capture with photo, video and voice notes.",
+      "OpenAI analyses inspection data to generate defect reports, property health scores and repair cost estimates; Google Maps suggests top-rated local contractors.",
+      "Stripe payments with webhook confirmation to unlock reports, plus push notifications and professional PDF reports.",
     ],
-    result: "A MERN chat app where unwanted messages are impossible by design, with seamless logins.",
+    result: "Taken from informal verbal requirements to App Store and Google Play submission, with the full EAS build and release pipeline.",
   },
   {
     slug: "cheap-verifier",
@@ -179,24 +179,16 @@ export const projects: Project[] = [
 
 export const experience = [
   {
-    company: "techBean",
-    place: "Remote (Australia)",
-    role: "Software Engineer · Full time",
-    dates: "Aug 2025 – Present",
-    points: [
-      "Ship 3+ full-stack features per sprint with React, Node.js, Express, MongoDB and PostgreSQL.",
-      "Cut API response times by 35% with query optimisation, indexing and Redis caching.",
-      "Built 2 cross-platform React Native apps with Expo.",
-    ],
-  },
-  {
     company: "Bugmonks",
     place: "Lahore",
     role: "Full-Stack Developer · Full time",
-    dates: "Apr 2025 – Aug 2025",
+    dates: "Apr 2025 – Present",
     points: [
-      "Built a MERN clinic management system handling 500+ appointments a month, with Stripe billing and email/SMS reminders.",
-      "Role-based access for Admin, Doctor and Patient; 25+ Swagger-documented API endpoints.",
+      "Ship full-stack features every sprint with React, Node.js, Express, MongoDB and PostgreSQL, on schedule across milestones.",
+      "Sped up slow API endpoints with query tuning, indexes and Redis caching so the app stays responsive under heavy traffic.",
+      "Built cross-platform React Native apps for iOS and Android with Expo from one shared codebase.",
+      "Built a payments setup with Stripe subscriptions, one-time checkout and manual invoicing tied to one access layer.",
+      "Real-time messaging, presence and progress updates with Socket.io; RESTful APIs fully documented in Swagger.",
     ],
   },
   {
@@ -205,8 +197,9 @@ export const experience = [
     role: "Full-Stack Developer · Full time",
     dates: "Feb 2025 – Apr 2025",
     points: [
-      "Built and deployed a real estate SaaS on AWS for a UAE client with 300+ listings.",
-      "Integrated Stripe and PayPal payments and real-time WebSocket notifications.",
+      "Built and deployed a full-featured real estate SaaS with advanced filtering, comparisons, saved listings and application tracking.",
+      "Integrated Stripe payments and third-party document generation, removing a large share of manual paperwork.",
+      "Real-time WebSocket notifications and role-based access, plus an admin panel for listings, leads, approvals and analytics.",
     ],
   },
 ];
@@ -219,10 +212,10 @@ export const education = {
 
 export const highlights = [
   { title: "Real-time features", text: "Live chat, presence, notifications and progress updates with Socket.io and WebSockets." },
-  { title: "Payments that work", text: "Stripe subscriptions, one-time checkout, invoices and PayPal, wired to user access." },
+  { title: "Payments that work", text: "Stripe subscriptions, one-time checkout, and manual invoices, all wired to user access." },
   { title: "Secure by default", text: "JWT with refresh tokens, Google OAuth and role-based access for every user type." },
-  { title: "AI integrations", text: "AI chatbots and automated workflows plugged into your existing site or app." },
-  { title: "Production deployments", text: "Shipped to AWS and Vercel, with Swagger-documented APIs your team can pick up." },
+  { title: "AI integrations", text: "OpenAI-powered features like auto-generated reports, scores and chatbots, built into your app." },
+  { title: "Shipped to production", text: "Apps released to the App Store and Google Play, with Swagger-documented APIs and unit tests." },
 ];
 
 // Add real client reviews here (from Fiverr, PeoplePerHour, LinkedIn...). Empty = section hidden.

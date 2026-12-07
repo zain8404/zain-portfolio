@@ -47,7 +47,7 @@ const jsonLd = {
       image: `${site.url}/zain-photo.svg`,
       description: seo.description,
       address: { "@type": "PostalAddress", addressLocality: "Lahore", addressCountry: "PK" },
-      knowsAbout: ["React", "Node.js", "Express", "MongoDB", "TypeScript", "Next.js", "NestJS", "PostgreSQL", "Redis", "Stripe", "Shopify", "WordPress", "AI automation"],
+      knowsAbout: ["React", "Node.js", "Express", "MongoDB", "TypeScript", "React Native", "PostgreSQL", "Redis", "Socket.io", "Stripe", "OpenAI API", "Shopify", "WordPress"],
       sameAs: [site.facebook, site.github, site.linkedin, site.fiverr, site.peopleperhour].filter(Boolean),
     },
     {
