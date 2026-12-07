@@ -28,7 +28,7 @@
 .info .ok { color: #16a34a; font-weight: 600; }
 .barcode { width: 150px; height: 26px; margin: 12px auto 0;
   background: repeating-linear-gradient(90deg, #111 0 2px, transparent 2px 4px, #111 4px 5px, transparent 5px 8px, #111 8px 11px, transparent 11px 13px); }
-.url { font-size: 11px; color: var(--coral); margin-top: 6px; }
+.url { font-size: 10.5px; color: var(--coral); margin: 6px 16px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .back { transform: rotateY(180deg); padding: 40px 26px 26px; text-align: left; font-size: 13px; color: var(--muted); }
 .cornerTop { position: absolute; top: 0; left: 0; width: 140px; height: 60px; background: linear-gradient(135deg, #ff7a45, var(--coral)); border-bottom-right-radius: 100% 100%; }
 .cornerBottom { position: absolute; bottom: 0; right: 0; width: 120px; height: 46px; background: linear-gradient(135deg, #ff7a45, var(--coral)); border-top-left-radius: 100% 100%; }
