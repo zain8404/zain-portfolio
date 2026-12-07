@@ -11,7 +11,7 @@ export const site = {
   github: "https://github.com/zain8404",
   linkedin: "https://www.linkedin.com/in/zain-ul-aabideen-dev",
   // Add these when ready; empty = hidden on the site
-  fiverr: "",
+  fiverr: "https://www.fiverr.com/zain_dev_pro",
   peopleperhour: "",
   bookCallUrl: "", // e.g. https://cal.com/your-name/15min
   formEndpoint: "https://formsubmit.co/ajax/zaincodex0@gmail.com",
