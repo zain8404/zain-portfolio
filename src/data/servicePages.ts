@@ -111,4 +111,29 @@ export const servicePages: ServicePage[] = [
       { q: "How do we start?", a: "Tell me your goal, who will use it and your budget. I'll come back with a clear plan of screens and features before any building starts." },
     ],
   },
+{
+    slug: "ai-chatbot-development",
+    keyword: "AI Chatbot Development",
+    title: "AI Chatbot Developer for Small Businesses (OpenAI)",
+    description:
+      "AI chatbot development by Zain Ul Aabideen: OpenAI-powered chatbots and automation for small business websites and apps, built with React and Node.js.",
+    h1: "AI Chatbot Development for Small Businesses",
+    intro: [
+      "Customers ask the same questions every day. I build AI chatbots that answer them on your website, 24/7, using your own business information, and pass real leads to you.",
+      "I've built OpenAI features into production apps, like auto-generated inspection reports, health scores and repair cost estimates in the InspecAI mobile app.",
+    ],
+    build: [
+      { title: "Website chatbots", text: "A chat widget on your site that answers questions about your services, prices and hours." },
+      { title: "Lead capture", text: "The bot collects name, email and what the visitor needs, and sends it straight to you." },
+      { title: "AI inside your app", text: "OpenAI-powered reports, summaries and scores built into your web or mobile app." },
+      { title: "Workflow automation", text: "Automate repetitive tasks like replies, document generation and notifications." },
+    ],
+    projects: ["inspecai", "curriculum-r-trivial"],
+    stack: ["OpenAI API", "React", "Node.js", "Express", "MongoDB", "Socket.io", "JWT"],
+    faqs: [
+      { q: "What can an AI chatbot do for my business?", a: "It answers common customer questions instantly, works around the clock and collects leads while you're busy, so fewer enquiries are missed." },
+      { q: "Will the chatbot know about my business?", a: "Yes. It's set up with your own information, like services, prices, hours and FAQs, so its answers are about your business." },
+      { q: "Can it work on my existing website?", a: "Yes. The chatbot is added to your current site as a small widget, whether it's WordPress, Shopify or a custom site." },
+    ],
+  },
 ];

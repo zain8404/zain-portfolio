@@ -41,6 +41,7 @@ const jsonLd = {
       "@type": "Person",
       "@id": `${site.url}/#person`,
       name: site.name,
+      alternateName: ["Zain Ul Abideen", "Zain-Ul-Aabideen", "Zain Ul Abdeen", "Zain Rana"],
       url: site.url,
       email: `mailto:${site.email}`,
       jobTitle: site.role,
