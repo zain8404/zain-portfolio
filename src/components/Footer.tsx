@@ -1,5 +1,6 @@
 import { navLinks, site } from "@/data/site";
 import SocialLinks from "./SocialLinks";
+import { servicePages } from "@/data/servicePages";
 import styles from "./Sections.module.css";
 
 export default function Footer() {
@@ -15,6 +16,9 @@ export default function Footer() {
         <a href="/resume">CV</a>
         <a href="/#contact">Contact</a>
         <a href="/privacy">Privacy</a>
+      </nav>
+      <nav className={styles.footNav} aria-label="Services">
+        {servicePages.map((p) => <a key={p.slug} href={`/services/${p.slug}`}>{p.keyword}</a>)}
       </nav>
       <SocialLinks className={styles.footNav} />
       <span className={styles.copy}>© {new Date().getFullYear()} {site.name}</span>

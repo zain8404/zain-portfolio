@@ -1,5 +1,6 @@
 import { services } from "@/data/site";
 import styles from "./Sections.module.css";
+import { servicePages } from "@/data/servicePages";
 
 export default function Services() {
   return (
@@ -16,6 +17,12 @@ export default function Services() {
           </div>
         ))}
       </div>
+      <p className="reveal" style={{ marginTop: 34, display: "flex", flexWrap: "wrap", gap: "10px 20px", fontWeight: 600 }}>
+        <span style={{ color: "var(--muted)" }}>Learn more:</span>
+        {servicePages.map((p) => (
+          <a key={p.slug} href={`/services/${p.slug}`} style={{ color: "var(--navy)", textDecoration: "underline" }}>{p.keyword}</a>
+        ))}
+      </p>
     </section>
   );
 }
