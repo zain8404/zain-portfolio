@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   title: { default: seo.title, template: `%s | ${site.name}` },
   description: seo.description,
   keywords: seo.keywords,
+  verification: { google: "bMpJSA8kuc0gjhuMTSUBY9M62l3Bf2QHQBeeYrriwcg" },
   authors: [{ name: site.name, url: site.url }],
   creator: site.name,
   applicationName: `${site.name} Portfolio`,
