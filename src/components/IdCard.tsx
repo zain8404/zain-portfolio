@@ -162,7 +162,7 @@ export default function IdCard() {
         <path ref={strap} className={styles.strap} />
       </svg>
       <div className={styles.card} ref={card} style={{ width: CARD_W, height: CARD_H }}
-        role="button" tabIndex={0} aria-label="Zain's ID card. Drag it around, click to flip."
+        role="button" tabIndex={0} aria-roledescription="ID card"
         onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setFlipped((f) => !f); } }}>
         <div className={styles.clip}><span /></div>
         <div className={`${styles.inner} ${flipped ? styles.flipped : ""}`}>
@@ -173,9 +173,9 @@ export default function IdCard() {
             <div className={styles.logo}><b>zain<span>.</span></b><small>Web · Mobile · AI</small></div>
             <div className={styles.photoRing}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/zain-ul-aabideen.jpg" alt="Zain Ul Aabideen, Full-Stack MERN developer in Lahore" draggable={false} />
+              <img src="/zain-ul-aabideen-badge.webp" width={132} height={132} fetchPriority="high" decoding="async" alt="Zain Ul Aabideen, Full-Stack MERN developer in Lahore" draggable={false} />
             </div>
-            <h3 className={styles.name}>Zain Ul Aabideen</h3>
+            <p className={styles.name}>Zain Ul Aabideen</p>
             <p className={styles.job}>Full-Stack MERN Developer</p>
             <dl className={styles.info}>
               <div><dt>Experience:</dt><dd>1.5+ years</dd></div>
@@ -191,7 +191,7 @@ export default function IdCard() {
             <div className={styles.cornerTop} />
             <div className={styles.cornerBottom} />
             <div className={styles.logoBack}><b>zain<span>.</span></b></div>
-            <h4>What I build :</h4>
+            <p className={styles.backH}>What I build :</p>
             <ul>
               <li>Web apps, SaaS &amp; dashboards</li>
               <li>iOS &amp; Android mobile apps</li>
@@ -199,7 +199,7 @@ export default function IdCard() {
               <li>Shopify &amp; WordPress sites</li>
             </ul>
             <hr />
-            <h4>Contact :</h4>
+            <p className={styles.backH}>Contact :</p>
             <p><b>Email:</b> {site.email}</p>
             <p><b>Fiverr:</b> zain_dev_pro</p>
             <p><b>GitHub:</b> zain8404</p>
