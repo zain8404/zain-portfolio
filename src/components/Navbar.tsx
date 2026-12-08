@@ -14,7 +14,7 @@ export default function Navbar() {
   }, []);
   return (
     <nav className={`${styles.nav} ${scrolled ? styles.scrolled : ""}`}>
-      <a href="/#top" className={styles.logo}>{site.shortName}<span>.</span>dev</a>
+      <a href="/#top" className={styles.logo}>{site.shortName}<span>.</span></a>
       <ul className={`${styles.links} ${open ? styles.open : ""}`}>
         {navLinks.map((l) => (
           <li key={l.href}><a href={l.href} onClick={() => setOpen(false)}>{l.label}</a></li>
