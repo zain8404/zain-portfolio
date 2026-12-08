@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className={styles.footer}>
       <div className={styles.footCol}>
-        <b className={styles.footLogo}>zain<span>.</span>dev</b>
+        <b className={styles.footLogo}>zain<span>.</span></b>
         <span>{site.role} · {site.location}</span>
         <span>{site.available ? "● Available for freelance projects" : "Currently fully booked"}</span>
       </div>

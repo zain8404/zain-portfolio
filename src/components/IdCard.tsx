@@ -170,7 +170,7 @@ export default function IdCard() {
           <div className={`${styles.face} ${styles.front}`}>
             <div className={styles.wave} />
             <div className={styles.slot} />
-            <div className={styles.logo}><b>zain<span>.</span>dev</b><small>Web · Mobile · AI</small></div>
+            <div className={styles.logo}><b>zain<span>.</span></b><small>Web · Mobile · AI</small></div>
             <div className={styles.photoRing}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/zain-ul-aabideen.jpg" alt="Zain Ul Aabideen, Full-Stack MERN developer in Lahore" draggable={false} />
@@ -190,7 +190,7 @@ export default function IdCard() {
             <div className={styles.slot} />
             <div className={styles.cornerTop} />
             <div className={styles.cornerBottom} />
-            <div className={styles.logoBack}><b>zain<span>.</span>dev</b></div>
+            <div className={styles.logoBack}><b>zain<span>.</span></b></div>
             <h4>What I build :</h4>
             <ul>
               <li>Web apps, SaaS &amp; dashboards</li>
