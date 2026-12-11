@@ -113,9 +113,33 @@ export type Project = {
   liveUrl?: string;
   githubUrl?: string;
   image?: string; // put a screenshot in /public/projects/ and write "/projects/name.png"
+  images?: { src: string; alt: string }[]; // screenshot gallery (first image is shown large)
 };
 
 export const projects: Project[] = [
+  {
+    slug: "fixlane",
+    title: "Fixlane",
+    type: "Own Product · Field Service SaaS",
+    problem: "Small HVAC, plumbing and electrical businesses still run their day on phone calls, whiteboards and Google Calendar, so jobs get double-booked, missed or never invoiced.",
+    role: "Solo developer: product design, frontend, backend, database, auth, payments and deployment.",
+    stack: ["Next.js", "React", "TypeScript", "MongoDB", "Mongoose", "Zod", "Stripe", "Resend", "Vitest"],
+    highlights: [
+      "Owner dashboard with today's jobs, unassigned work, overdue invoices and revenue at a glance.",
+      "Drag-and-drop weekly schedule to assign and reschedule jobs across technicians.",
+      "Mobile technician app: today's route, Google Maps directions, tap to call, checklist and customer signature before a job can be completed.",
+      "Invoices from completed jobs with tax and terms, print/PDF, email to the customer and Stripe \"Pay now\" that marks them paid by webhook.",
+      "Multi-tenant accounts with Owner, Dispatcher and Technician roles, email invites and password reset; every business's data is kept separate.",
+    ],
+    result: "A working field-service product with a live demo anyone can try, clean typed code and 54 automated tests.",
+    liveUrl: "https://fixlane-psi.vercel.app",
+    images: [
+      { src: "/projects/fixlane-dashboard.webp", alt: "Fixlane owner dashboard with today's jobs and revenue" },
+      { src: "/projects/fixlane-schedule.webp", alt: "Fixlane drag-and-drop weekly technician schedule" },
+      { src: "/projects/fixlane-invoice.webp", alt: "Fixlane invoice created from a completed job" },
+      { src: "/projects/fixlane-tech.webp", alt: "Fixlane technician mobile app showing today's jobs" },
+    ],
+  },
   {
     slug: "curriculum-r-trivial",
     title: "Curriculum R-Trivial",

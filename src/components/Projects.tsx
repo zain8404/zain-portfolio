@@ -1,5 +1,6 @@
 import { projects } from "@/data/site";
 import styles from "./Projects.module.css";
+import ProjectGallery from "./ProjectGallery";
 
 export default function Projects() {
   return (
@@ -10,10 +11,12 @@ export default function Projects() {
         {projects.map((p, i) => (
           <article key={p.slug} className={`${styles.card} reveal`} data-hover>
             <div className={styles.top}>
-              <span className={styles.num}>0{i + 1}</span>
+              <span className={styles.num}>{String(i + 1).padStart(2, "0")}</span>
               <span className={styles.type}>{p.type}</span>
             </div>
-            {p.image && (
+            {p.images && p.images.length > 0 ? (
+              <ProjectGallery title={p.title} images={p.images} />
+            ) : p.image && (
               // eslint-disable-next-line @next/next/no-img-element
               <img src={p.image} alt={`${p.title} screenshot`} className={styles.shot} loading="lazy" />
             )}
