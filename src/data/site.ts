@@ -266,4 +266,35 @@ export const testimonials: { quote: string; name: string; project: string; sourc
 ];
 
 // Fill in to show a pricing section. Empty = hidden.
-export const pricing: { title: string; price: string; timeline: string; points: string[] }[] = [];
+export const pricing: { title: string; price: string; timeline: string; points: string[] }[] = [
+  {
+    title: "AI Chatbot Setup",
+    price: "from $150",
+    timeline: "Live in 3 days",
+    points: [
+      "Chatbot trained on your business, added to your website",
+      "Answers customer questions day and night",
+      "2-minute demo on your own site before you pay",
+    ],
+  },
+  {
+    title: "AI MVP / Prototype",
+    price: "from $199",
+    timeline: "Typical timeline: 1–2 weeks",
+    points: [
+      "Your idea turned into a working product people can use",
+      "Sign-up, dashboard and core features",
+      "Deployed live, with clean code handed over",
+    ],
+  },
+  {
+    title: "Web App / SaaS",
+    price: "from $499",
+    timeline: "Typical timeline: 2–4 weeks",
+    points: [
+      "Full product: accounts, roles, payments and admin panel",
+      "Stripe billing wired to user access",
+      "Tested, documented and ready for real customers",
+    ],
+  },
+];
