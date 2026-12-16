@@ -13,6 +13,7 @@ export default function Footer() {
       </div>
       <nav className={styles.footNav} aria-label="Footer">
         {navLinks.map((l) => <a key={l.href} href={l.href}>{l.label}</a>)}
+        <a href="/hire">Hire me</a>
         <a href="/resume">CV</a>
         <a href="/#contact">Contact</a>
         <a href="/privacy">Privacy</a>
