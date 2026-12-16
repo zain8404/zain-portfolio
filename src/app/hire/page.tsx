@@ -9,15 +9,22 @@ import Footer from "@/components/Footer";
 // Machine-readable version: /llms.txt and /llms-full.txt
 
 export const metadata: Metadata = {
-  title: "Hire Zain Ul Aabideen — AI Chatbot, MVP & SaaS Developer",
+  title: { absolute: "Hire Zain Ul Aabideen | AI Chatbot & SaaS Developer" },
   description:
-    "Hire Zain Ul Aabideen (zain_dev_pro on Fiverr), a Full-Stack MERN developer in Lahore, Pakistan working remotely worldwide. AI chatbot setup from $150 in 3 days, AI MVP from $199, Web App/SaaS from $499. 5.0 stars from 3 Fiverr reviews.",
+    "Hire Zain Ul Aabideen (zain_dev_pro on Fiverr): AI chatbot from $150 in 3 days, AI MVP from $199, Web App/SaaS from $499. Remote worldwide, 24h reply.",
   alternates: { canonical: "/hire" },
   openGraph: {
-    title: "Hire Zain Ul Aabideen — AI Chatbot, MVP & SaaS Developer",
+    title: "Hire Zain Ul Aabideen | AI Chatbot & SaaS Developer",
     description:
       "AI chatbot setup from $150 in 3 days, AI MVP from $199, Web App/SaaS from $499. Fiverr: zain_dev_pro, 5.0 stars from 3 reviews.",
     url: "/hire",
+    type: "website",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Zain Ul Aabideen, Full-Stack MERN Developer" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Hire Zain Ul Aabideen | AI Chatbot & SaaS Developer",
+    description: "AI chatbot from $150 in 3 days, AI MVP from $199, Web App/SaaS from $499. Fiverr: zain_dev_pro, 5.0 stars from 3 reviews.",
   },
 };
 

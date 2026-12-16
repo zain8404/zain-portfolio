@@ -83,9 +83,9 @@ export const process = [
 ];
 
 export const seo = {
-  title: "Zain Ul Aabideen | MERN Stack & SaaS Developer (React, Node.js)",
+  title: "Zain Ul Aabideen | MERN Stack Developer",
   description:
-    "Full-Stack MERN developer in Lahore building SaaS MVPs, dashboards, CRMs and AI chatbots for businesses worldwide. React, Node.js, MongoDB.",
+    "MERN stack developer in Lahore (React, Node.js, MongoDB) building SaaS MVPs, dashboards, CRMs and AI chatbots. Remote worldwide, replies in 24h.",
   keywords: [
     "Zain Ul Aabideen", "MERN stack developer", "full stack developer", "full stack web developer", "React.js developer", "SaaS MVP development", "custom web application development",
     "Node.js developer", "React Native developer", "hire MERN developer", "freelance web developer",
@@ -99,6 +99,9 @@ export const faqs = [
   { q: "Which technologies do you use?", a: "Mainly React, Node.js, Express and MongoDB with TypeScript, plus React Native, PostgreSQL, Redis, Stripe payments, JWT auth, Socket.io and the OpenAI API. For stores and simple sites I also use Shopify and WordPress." },
   { q: "Do you work with clients outside Pakistan?", a: "Yes. I'm based in Lahore, Pakistan and work remotely with clients and teams in other countries." },
   { q: "How do we start a project?", a: "Email me at zaincodex0@gmail.com or message me on Facebook with what you need. We discuss your goal and budget, then I send a clear plan before any work starts." },
+  { q: "What are your starting prices?", a: "AI Chatbot Setup from $150, live in 3 days. AI MVP / Prototype from $199, typically 1-2 weeks. Web App / SaaS from $499, typically 2-4 weeks. Final price depends on scope and is agreed before work starts." },
+  { q: "Can you fix an existing or AI-built app?", a: "Yes. I can review an existing React or Node.js app, including apps first built with AI tools like Lovable or Bolt, fix bugs and broken auth or payments, and get it ready for real users." },
+  { q: "How fast do you reply?", a: "Within 24 hours. I'm based in Lahore, Pakistan and work 100% remotely with clients worldwide." },
 ];
 
 export type Project = {

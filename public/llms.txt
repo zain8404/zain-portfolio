@@ -23,6 +23,8 @@
 - AI MVP / Prototype — from $199, typical timeline 1–2 weeks. Your idea turned into a working product with sign-up, dashboard and core features, deployed live with clean code handed over. Details: https://zain-portfolio-mocha.vercel.app/services/saas-mvp-development
 - Web App / SaaS — from $499, typical timeline 2–4 weeks. Full product with accounts, roles, Stripe payments and an admin panel, tested and documented. Details: https://zain-portfolio-mocha.vercel.app/services/custom-web-application-development
 - Also: dashboards and CRMs, mobile apps (iOS and Android from one codebase), Shopify stores and WordPress websites, AI automation workflows.
+- Also: fixing existing React/Node.js apps, including apps first built with AI tools like Lovable or Bolt (bugs, broken auth/payments, production readiness). Bug-fix price is quoted after seeing the issue.
+- AI chatbots can be set up for clinics (e.g. dental practices): treatment/price/hours answers, appointment enquiry capture, emergencies directed to call the clinic.
 
 ## Service pages
 

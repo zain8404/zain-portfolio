@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { site, projects, testimonials } from "@/data/site";
+import { site, projects, testimonials, process } from "@/data/site";
 import { servicePages } from "@/data/servicePages";
 import JsonLd from "@/components/JsonLd";
 import styles from "./service.module.css";
@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: `${p.title} | ${site.name}` },
     description: p.description,
     alternates: { canonical: url },
-    openGraph: { title: p.title, description: p.description, url, type: "website" },
+    openGraph: { title: p.title, description: p.description, url, type: "website", images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: `${site.name}, Full-Stack MERN Developer` }] },
     twitter: { card: "summary_large_image", title: p.title, description: p.description },
   };
 }
@@ -44,6 +44,9 @@ export default async function ServicePageView({ params }: { params: Promise<{ sl
         url: pageUrl,
         areaServed: "Worldwide",
         provider: { "@id": `${site.url}/#person` },
+        ...(p.offer
+          ? { offers: { "@type": "Offer", name: p.offer.name, description: p.offer.text, price: p.offer.price, priceCurrency: "USD", url: pageUrl, availability: "https://schema.org/InStock" } }
+          : {}),
       },
       {
         "@type": "BreadcrumbList",
@@ -84,6 +87,30 @@ export default async function ServicePageView({ params }: { params: Promise<{ sl
             <article key={b.title} className={styles.card}>
               <h3>{b.title}</h3>
               <p>{b.text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {p.offer && (
+        <section className={styles.block}>
+          <h2 className={styles.h2}>Price and timeline</h2>
+          <article className={styles.card}>
+            <h3>{p.offer.name} — from ${p.offer.price}</h3>
+            <p>{p.offer.text}</p>
+            <p>{p.offer.timeline}. Final price depends on scope and is agreed before work starts. I reply within 24 hours and work 100% remotely.</p>
+            <a href="/hire" className={styles.more}>See all services and starting prices →</a>
+          </article>
+        </section>
+      )}
+
+      <section className={styles.block}>
+        <h2 className={styles.h2}>How it works</h2>
+        <div className={styles.grid}>
+          {process.map((step, i) => (
+            <article key={step.title} className={styles.card}>
+              <h3>{i + 1}. {step.title}</h3>
+              <p>{step.text}</p>
             </article>
           ))}
         </div>
@@ -134,7 +161,7 @@ export default async function ServicePageView({ params }: { params: Promise<{ sl
 
       <section className={styles.cta}>
         <h2>Let&apos;s build it together</h2>
-        <p>Tell me what you need and I&apos;ll reply with a clear plan.</p>
+        <p>Tell me what you need and I&apos;ll reply within 24 hours with a clear plan. See <a href="/hire">services and starting prices</a> first if you like.</p>
         <a className="btn btn-primary" href="/#contact">Get in touch</a>
       </section>
 

@@ -4,7 +4,7 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: "Privacy note",
-  description: "How the contact form on this site uses your details.",
+  description: "Privacy note for Zain Ul Aabideen's portfolio: how the contact form uses your details and how privacy-friendly analytics counts page views.",
   alternates: { canonical: "/privacy" },
 };
 
